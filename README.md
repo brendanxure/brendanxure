@@ -2,7 +2,6 @@
                                                                
 
 - 🔭 I’m currently working on something that will blow your mind
-- 🌱 I’m currently developing softwares
 - 👯 I’m looking to collaborate with software developers equipped with fascinating skills
 - 💬 Ask me about Spring Boot, ReactJs, NextJs, NodeJs, MongoDB, PostgreSQL, Microsoft SQL Server, Selenium Web Testing
 - ✍️ I write Javascript, TypeScript, Python, C#, Java and COBOL.
