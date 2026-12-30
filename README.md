@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on something that will blow your mind
 - 👯 I’m looking to collaborate with software developers equipped with fascinating skills
-- 💬 Ask me about Spring Boot, ReactJs, NextJs, NodeJs, MongoDB, PostgreSQL, Microsoft SQL Server, Selenium Web Testing
+- 💬 Ask me about Spring Boot, ReactJs, NextJs, NodeJs, MongoDB, PostgreSQL, Microsoft SQL Server
 - ✍️ I write Javascript, TypeScript, Python, C# and Java
 - 📫 How to reach me: brendanxure@outlook.com
 - ⚡ Fun fact: I love learning new things and learn fast.
