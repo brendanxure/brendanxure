@@ -2,7 +2,7 @@
                                                                
 
 - 🔭 I’m currently working on something that will blow your mind
-- 👯 I’m looking to collaborate with software developers equipped with fascinating skills
+- 👯 I’m looking to collaborate with software developers and like minds equipped with fascinating skills
 - 💬 Ask me about Spring Boot, ReactJs, NextJs, NodeJs, MongoDB, PostgreSQL, Microsoft SQL Server
 - ✍️ I write Javascript, TypeScript, Python, C# and Java
 - 📫 How to reach me: brendanxure@outlook.com
